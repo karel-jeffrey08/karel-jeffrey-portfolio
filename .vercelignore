@@ -1,0 +1,5 @@
+cravora
+node_modules
+.next
+.git
+*.md
