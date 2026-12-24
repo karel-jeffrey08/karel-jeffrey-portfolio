@@ -14,7 +14,7 @@ export const personalInfo = {
   location: "Puducherry, India",
   linkedin: "https://www.linkedin.com/in/karel-jeffrey-j",
   github: "https://github.com/karel-jeffrey08",
-  resumePath: "/Karel%20Jeffrey%20J%20Resume.pdf",
+  resumePath: "/Karel-Jeffrey-J-Resume.pdf",
 };
 
 export const aboutText = {
